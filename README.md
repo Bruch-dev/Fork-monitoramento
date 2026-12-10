@@ -11,7 +11,6 @@ Desenvolver uma aplicação web para simular uma linha de produção, procurando
 ### Funcionalidades
 ---
  - Dashboard de produção.
- - Monitoramento de equipamentos.
  - Controle de início e parada de produção.
  - Registro de refugos.
  - Histórico de eventos.
@@ -23,8 +22,7 @@ Desenvolver uma aplicação web para simular uma linha de produção, procurando
 1. HTML5
 2. CSS3
 3. JavaScript
-4. Git
-5. GitHub
+4. GitHub
 
 ### Estrutura
 
@@ -32,7 +30,7 @@ Desenvolver uma aplicação web para simular uma linha de produção, procurando
 Monitoramento-chao-de-fabrica
  ├── index.html
  ├── style.css
- ├── scirpt.js
+ ├── script.js
  └── README.md
 ```
 #### *Como Executar*
