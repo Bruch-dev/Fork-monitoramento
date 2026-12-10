@@ -1,3 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEG Line Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        <div class="logo">WEG <span>LINE MONITOR</span></div>
+        <div class="system-status">
+            <span class="status-dot"></span>
+            <span id="systemStatus">Sistema ativo</span>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="welcome">
+            <div>
+                <h1>Monitoramento da Produção</h1>
+                <p>Acompanhamento em tempo real da linha industrial.</p>
+            </div>
+            <div class="clock" id="clock">--:--:--</div>
+        </section>
+
+
+        <section class="metrics">
+            <div class="card">
+                <p>Peças produzidas</p>
+                <h2 id="produced">0</h2>
+            </div>
+
+
+            <div class="card">
+                <p>Meta de produção</p>
+                <h2 id="goal">1000</h2>
+            </div>
+
+
+            <div class="card">
+                <p>Peças rejeitadas</p>
+                <h2 id="rejected">0</h2>
+            </div>
+
+
+            <div class="card">
+                <p>Progresso</p>
+                <h2 id="progressText">0%</h2>
+            </div>
+        </section>
+
+
+        <section class="panel">
+            <h2>Progresso da produção</h2>
+            <div class="progress-bar">
+                <div id="progressBar"></div>
+            </div>
+            <p id="progressDescription">0 de 1000 peças produzidas</p>
+        </section>
 
 
         <section class="panel">
